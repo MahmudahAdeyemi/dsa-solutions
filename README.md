@@ -48,9 +48,9 @@ The `README.md` contains a short explanation of:
 
 | Topic                  | Problems Solved |
 | ---------------------- | --------------: |
-| Arrays & Hashing       |               0 |
-| Two Pointers           |               0 |
-| Sliding Window         |               0 |
+| Arrays & Hashing       |              19 |
+| Two Pointers           |              11 |
+| Sliding Window         |               9 |
 | Stack                  |               0 |
 | Binary Search          |               0 |
 | Linked List            |               0 |
