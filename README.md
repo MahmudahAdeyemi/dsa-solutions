@@ -48,8 +48,8 @@ The `README.md` contains a short explanation of:
 
 | Topic                  | Problems Solved |
 | ---------------------- | --------------: |
-| Arrays & Hashing       |              19 |
-| Two Pointers           |              11 |
+| Arrays & Hashing       |              21 |
+| Two Pointers           |              12 |
 | Sliding Window         |               9 |
 | Stack                  |               0 |
 | Binary Search          |               0 |
